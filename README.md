@@ -1,30 +1,39 @@
-# Rafael Guedes
+## Tecnologias e conhecimentos
 
-<h3 align="center">Software Development | Python | Java | JavaScript</h3>
+### Linguagens de programação
 
-<p align="center">
-  Desenvolvedor em formação, movido pela curiosidade, tecnologia e pela vontade de entender como as coisas funcionam.
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,javascript" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rafael-guedes-56143a43a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/Rafael-Guedes-DEV">
-    <img src="https://img.shields.io/badge/GitHub-Repositórios-181717?style=for-the-badge&logo=github" />
-  </a>
+- **Python:** desenvolvimento de aplicações, lógica de programação e manipulação de dados.
+- **Java:** fundamentos de programação e orientação a objetos.
+- **JavaScript:** fundamentos de desenvolvimento e programação para aplicações Web.
+
+### Frameworks e tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,nodejs" />
 </p>
 
----
+- **Django:** desenvolvimento de aplicações Web com Python.
+- **Node.js:** desenvolvimento de aplicações e execução de JavaScript no ambiente Backend.
 
-## Sobre mim
+### Ferramentas
 
-Sou um profissional em transição de carreira para a área de Tecnologia da Informação, com interesse em desenvolvimento de software, programação e sistemas.
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+</p>
 
-Minha trajetória profissional começou na usinagem mecânica, área na qual desenvolvi experiência com fresamento, torneamento, interpretação de desenhos técnicos, processos de fabricação e resolução de problemas.
+- **Git e GitHub:** versionamento de código e gerenciamento de repositórios.
+- **Visual Studio Code:** ambiente de desenvolvimento.
+- **Linux:** contato com ambiente e ferramentas de desenvolvimento.
 
-Essa experiência me proporcionou uma visão prática sobre processos, precisão e raciocínio lógico, habilidades que também considero importantes no desenvolvimento de software.
+### Conhecimentos em desenvolvimento
 
-Minha curiosidade por tecnologia me levou à programação. Desde então, venho estudando diferentes linguagens, ferramentas e conceitos, buscando compreender não apenas como desenvolver aplicações, mas também como funcionam por trás delas.
-
-Gosto de aprender coisas novas, experimentar tecnologias e buscar respostas para problemas. Tenho especial
+- Lógica de programação e algoritmos.
+- Programação orientada a objetos (POO).
+- Desenvolvimento de aplicações.
+- Manipulação de arquivos.
+- Estruturação e organização de código.
+- Fundamentos de desenvolvimento Web.
