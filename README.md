@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/Rafael-Guedes-DEV">
-    <img src="https://img.shields.io/badge/GitHub-Repositórios-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -27,9 +27,9 @@ Essa experiência contribuiu para desenvolver meu raciocínio lógico, capacidad
 
 Minha curiosidade por tecnologia me levou a explorar diferentes linguagens, ferramentas e conceitos de desenvolvimento. Gosto de entender como as coisas funcionam, experimentar novas tecnologias e encontrar soluções para problemas.
 
-Tenho especial interesse em desenvolvimento de software, principalmente Backend, mas mantenho meu aprendizado aberto às diferentes possibilidades dentro da Tecnologia da Informação.
+Tenho especial interesse em desenvolvimento Backend, mas mantenho meu aprendizado aberto às diferentes possibilidades dentro da Tecnologia da Informação.
 
-Meu objetivo é transformar meus conhecimentos em experiência profissional, desenvolver projetos cada vez mais completos e construir uma carreira sólida na área de tecnologia.
+Meu objetivo é transformar meus conhecimentos em experiência profissional, desenvolver soluções cada vez mais completas e construir uma carreira sólida na área de tecnologia.
 
 ## Tecnologias e conhecimentos
 
@@ -59,7 +59,7 @@ Meu objetivo é transformar meus conhecimentos em experiência profissional, des
 </p>
 
 - **Git:** controle de versão.
-- **GitHub:** gerenciamento e compartilhamento de projetos.
+- **GitHub:** gerenciamento e compartilhamento de código.
 - **Visual Studio Code:** ambiente de desenvolvimento.
 - **Linux:** contato com sistemas e ferramentas de desenvolvimento.
 
@@ -75,16 +75,13 @@ Meu objetivo é transformar meus conhecimentos em experiência profissional, des
 - Banco de dados e SQL.
 - Automação e resolução de problemas.
 
-## Projetos
+## Trajetória e aprendizado
 
-Aqui estão alguns dos meus projetos e repositórios de estudos, que representam minha evolução e aplicação prática dos conhecimentos em programação.
+Atualmente, estou direcionando meus esforços para ampliar meus conhecimentos em programação e desenvolvimento de software.
 
-| Projeto | Descrição |
-|---|---|
-| [Max-encryp](https://github.com/RafaelXGuedes/Max-encryp) | Aplicação introdutória em Python com interface gráfica para codificação e decodificação Base64. |
-| [Python](https://github.com/RafaelXGuedes/Python) | Repositório de estudos, exercícios e experimentações com a linguagem Python. |
+Busco aprofundar minha compreensão sobre linguagens, frameworks, arquitetura de aplicações e boas práticas de desenvolvimento.
 
-Estou continuamente desenvolvendo novos projetos e ampliando meu portfólio para explorar diferentes tecnologias e conceitos de desenvolvimento.
+Este perfil será utilizado para documentar minha evolução, registrar novos aprendizados e apresentar projetos desenvolvidos ao longo dessa jornada.
 
 ## GitHub Analytics
 
@@ -103,12 +100,4 @@ Acredito que conhecimentos de diferentes áreas podem se complementar e contribu
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rafael-guedes-56143a43a/">
-    <img src="https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>"A curiosidade de entender como as coisas funcionam é o que me mantém aprendendo."</i>
-</p>
+    <img src="https://img.shields.io/badge/LinkedIn-Conecte--se-
