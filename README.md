@@ -1,38 +1,30 @@
 # Rafael Guedes
 
-<h3 align="center">Backend Developer in Training | Python | Java</h3>
+<h3 align="center">Software Development | Python | Java | JavaScript</h3>
 
 <p align="center">
-  Desenvolvedor em formação, interessado em construir soluções de software, compreender sistemas e resolver problemas através da programação.
+  Desenvolvedor em formação, movido pela curiosidade, tecnologia e pela vontade de entender como as coisas funcionam.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rafael-guedes-56143a43a/">
+    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/Rafael-Guedes-DEV">
+    <img src="https://img.shields.io/badge/GitHub-Repositórios-181717?style=for-the-badge&logo=github" />
+  </a>
 </p>
 
 ---
 
 ## Sobre mim
 
-Sou um profissional em transição da área de usinagem mecânica para o desenvolvimento de software.
+Sou um profissional em transição de carreira para a área de Tecnologia da Informação, com interesse em desenvolvimento de software, programação e sistemas.
 
-Minha experiência com processos de fabricação, interpretação de desenhos técnicos e resolução de problemas mecânicos contribuiu para desenvolver meu raciocínio lógico, precisão e atenção aos detalhes.
+Minha trajetória profissional começou na usinagem mecânica, área na qual desenvolvi experiência com fresamento, torneamento, interpretação de desenhos técnicos, processos de fabricação e resolução de problemas.
 
-Atualmente, direciono meus estudos para o desenvolvimento Backend, com foco em Python, Java, lógica de programação e desenvolvimento de aplicações.
+Essa experiência me proporcionou uma visão prática sobre processos, precisão e raciocínio lógico, habilidades que também considero importantes no desenvolvimento de software.
 
-Utilizo este espaço para documentar meus estudos, compartilhar projetos e acompanhar minha evolução como desenvolvedor.
+Minha curiosidade por tecnologia me levou à programação. Desde então, venho estudando diferentes linguagens, ferramentas e conceitos, buscando compreender não apenas como desenvolver aplicações, mas também como funcionam por trás delas.
 
-## Tecnologias e ferramentas
-
-**Linguagens**
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java" />
-</p>
-
-**Ferramentas e ambiente de desenvolvimento**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
-
-**Estudando e aprofundando**
-- Desenvolvimento Backend
-- Programação orientada a objetos
-- APIs e integração de sistemas
-- Banco de dados e SQL
-- Estrutura de dados e lógica
+Gosto de aprender coisas novas, experimentar tecnologias e buscar respostas para problemas. Tenho especial
